@@ -18,6 +18,3 @@ AddHandler example-handler .prg      (place this after </Directory>)
 
 5. Go to localhost/test.prg
 
-Reading:
-
-http://www.kaiyuanba.cn/content/develop/Perl/Writing_Apache_Modules_with_Perl_and_C.pdf
