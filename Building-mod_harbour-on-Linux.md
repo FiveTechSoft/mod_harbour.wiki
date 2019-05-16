@@ -10,6 +10,8 @@ chmod 755 /usr/lib/apache2/modules/mod_harbour.so
 service apache2 restart
 ```
 
+html pages are placed at /var/www/html
+
 **OpenSuse**
 
 sudo zypper install apache2-devel
