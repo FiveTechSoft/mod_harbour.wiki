@@ -4,7 +4,7 @@
 
 https://home.apache.org/~steffenal/VC15/binaries/httpd-2.4.39-win64-VC15.zip
 
-**2.** Download the mod mod_harbour.so from this repository and copy it at:
+**2.** Download the mod mod_harbour.so from this repository and copy it to:
 
 c:\Apache24\modules\mod_harbour.so
 
