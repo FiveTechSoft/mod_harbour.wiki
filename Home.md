@@ -1,6 +1,6 @@
 **How to test the Apache mod on Windows:**
 
-| **1.** Download Apache from here and unzip it at c:\Apache24 |
+**1.** Download Apache from here and unzip it at c:\Apache24
 
 https://home.apache.org/~steffenal/VC15/binaries/httpd-2.4.39-win64-VC15.zip
 
