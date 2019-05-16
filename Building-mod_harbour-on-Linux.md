@@ -3,7 +3,7 @@
 apt install apache2-dev
 
 ```
- apxs -c -I../harbour/include -L../harbour/lib/linux/gcc -lharbour  mod_harbour.c
+ apxs -c -I../harbour/include -L../harbour/lib/linux/gcc -lharbour mod_harbour.c main.c
 
 ```
 In /etc/apache2/mods-available create a harbour.load with this content:
