@@ -9,6 +9,7 @@ cp mod_harbour.so /usr/lib/apache2/modules/mod_harbour.so
 chmod 755 /usr/lib/apache2/modules/mod_harbour.so
 service apache2 restart
 ```
+edit /etc/apache2/apache2.conf
 
 html pages are placed at /var/www/html
 
