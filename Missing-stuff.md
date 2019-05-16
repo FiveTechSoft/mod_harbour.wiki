@@ -1,3 +1,5 @@
+**Please notice that we don't use Perl at all actually.**
+
 When using Perl util.pl is not found. Here it is:
 
 https://serverfault.com/questions/323577/installing-apxs-on-windows-64
