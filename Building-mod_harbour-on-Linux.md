@@ -7,7 +7,7 @@ gcc -fpic -DSHARED_MODULE -I/usr/include/apache2 -I/usr/include/apr-1.0 -I../har
 ld -Bshareable -o mod_harbour.so mod_harbour.o
 cp mod_harbour.so /usr/lib/apache2/modules/mod_harbour.so
 chmod 755 /usr/lib/apache2/modules/mod_harbour.so
-apachectl restart
+service apache2 restart
 ```
 
 **OpenSuse**
