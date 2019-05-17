@@ -12,6 +12,8 @@ apt install apache2-dev
 apxs -c -i -e -I../harbour/include -L../harbour/lib/linux/gcc -lhbvm -lhbrtl -lhbcommon -lh
 brdd -lrddntx -lrddfpt -lhbcplr -lhbpp -lhbmacro -lhbsix -lgttrm -lm mod_harbour.c main.c 
 
+systemctl restart apache2
+
 ```
 
 html pages are placed at /var/www/html
