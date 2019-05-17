@@ -18,5 +18,7 @@ AddHandler harbour-handler .prg      (place this after </Directory>)
 
 **4.** In c:\Apache24\htdocs\ besides index.html add the provided test.prg
 
-**5.** From your web browser go to localhost/test.prg
+**5.** Start Apache executing c:\Apache24\bin\httpd.exe
+
+**6.** From your web browser go to localhost/test.prg
 
