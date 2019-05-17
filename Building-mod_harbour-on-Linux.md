@@ -9,7 +9,7 @@ make
 apt install apache2-dev
 
 ```
-apxs -c -i -e -I../harbour/include -L../harbour/lib/linux/gcc -Wl,--start-group -lhbvm -lhbrtl -lhbcommon -lhbrdd -lrddntx -lrddfpt -lhbcplr -lhbpp -lhbmacro -lhbsix -lgttrm -lm -Wl,--end-group mod_harbour.c main.c
+apxs -c -i -e -I../harbour/include -L../harbour/lib/linux/gcc -Wl,--start-group -lhbvm -lhbrtl -lhbcplr -lhbpp -lhbcommon -lhbrdd -lrddntx -lrddfpt -lhbmacro -lhbsix -lgttrm -lm -Wl,--end-group mod_harbour.c main.c
 
 systemctl restart apache2
 
