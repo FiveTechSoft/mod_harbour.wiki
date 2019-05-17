@@ -13,7 +13,6 @@ apxs -c -i -e -I../harbour/include -L../harbour/lib/linux/gcc -lhbvm -lhbrtl -lh
 brdd -lrddntx -lrddfpt -lhbcplr -lhbpp -lhbmacro -lhbsix -lgttrm -lm mod_harbour.c main.c 
 
 ```
-a2enmod harbour
 
 html pages are placed at /var/www/html
 
