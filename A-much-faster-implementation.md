@@ -1,0 +1,2 @@
+apxs -g -n harbour
+
