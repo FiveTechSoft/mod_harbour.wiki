@@ -6,7 +6,8 @@ make
 ```
 **Ubuntu**
 
-apt-get install apache2-dev
+sudo apt-get install apache2
+sudo apt-get install apache2-dev
 
 ```
 apxs -c -i -e -I../harbour/include -L../harbour/lib/linux/gcc -Wl,--start-group -lhbvm -lhbrtl -lhbcplr -lhbpp -lhbcommon -lhbrdd -lrddntx -lrddfpt -lhbmacro -lhbsix -lgttrm -lm -Wl,--end-group mod_harbour.c main.c
