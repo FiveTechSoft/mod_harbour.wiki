@@ -14,7 +14,7 @@ LoadModule harbour_module modules/mod_harbour.so
 
 ...
 
-AddHandler harbour-handler .prg      (place this after </Directory>)
+AddHandler harbour-handler .prg      (place this after </  Directory>)
 
 **4.** In c:\Apache24\htdocs\ besides index.html add the provided test.prg
 
