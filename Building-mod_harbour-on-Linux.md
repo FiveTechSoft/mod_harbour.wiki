@@ -1,3 +1,9 @@
+**Harbour must be built using this flag:**
+
+```
+export HB_USER_CFLAGS=-fPIC
+make
+```
 **Ubuntu**
 
 apt install apache2-dev
