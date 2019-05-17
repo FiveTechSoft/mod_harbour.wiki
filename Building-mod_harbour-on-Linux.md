@@ -19,6 +19,10 @@ If Apache fails to restart to disable the mod do this:
 
 a2dismod harbour
 
+to reenable it:
+
+a2enmod harbour
+
 html pages are placed at /var/www/html
 
 **OpenSuse**
