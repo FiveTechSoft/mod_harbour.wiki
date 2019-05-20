@@ -7,3 +7,5 @@ mysql -uroot -p
 mysql> show databases;
 
 mysql> exit;
+
+apt-get install libmysqlclient-dev
