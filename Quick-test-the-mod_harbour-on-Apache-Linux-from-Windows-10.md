@@ -21,6 +21,8 @@ sudo nano -c /var/www/html/test.prg
 
 Ctrl+X to save 
 
+and refresh your browser
+
 
 
 
