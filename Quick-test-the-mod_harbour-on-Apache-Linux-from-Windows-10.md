@@ -13,7 +13,7 @@ chmod +x ./mod_harbour/linux/go.sh
 
 ```
 
-**4.** On Windows from Microsoft Edge or Chrome go to localhost/test.prg
+**4.** On Windows Microsoft Edge or Chrome go to localhost/test.prg
 
 **5.** To start making your own tests, from Ubuntu do:
 
