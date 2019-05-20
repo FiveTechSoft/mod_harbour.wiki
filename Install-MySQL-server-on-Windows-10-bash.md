@@ -5,3 +5,5 @@ sudo service mysql start
 mysql -uroot -p
 
 mysql> show databases;
+
+mysql> exit;
