@@ -4,7 +4,7 @@
 
 **2.** A prompt will appear on Windows and click on Launch. After some minutes you will be prompted for a username and password of your choice
 
-**3.** From Ubuntu type this:
+**3.** From Ubuntu do this:
 
 ```
 git clone https://github.com/fivetechsoft/mod_harbour
