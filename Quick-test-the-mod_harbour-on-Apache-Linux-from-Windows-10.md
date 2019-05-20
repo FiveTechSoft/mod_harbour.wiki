@@ -7,6 +7,7 @@
 ```
 git clone https://github.com/fivetechsoft/mod_harbour
 chmod +x ./mod_harbour/linux/go.sh
+./mod_harbour/linux/go.sh
 
 ```
 
