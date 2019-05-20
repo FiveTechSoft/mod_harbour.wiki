@@ -6,3 +6,9 @@
 
 #define CRLF hb_OsNewLine()
 ```
+
+***
+```
+#xtranslate text into <v> [<rst:reset>]   => #pragma __text|<v>+=harbour_var(%s);if(<.rst.>,<v>:="",)
+```
+***
