@@ -4,8 +4,11 @@
 
 3. From Ubuntu type this:
 
+```
 git clone https://github.com/fivetechsoft/mod_harbour
+chmod +x ./mod_harbour/linux/go.sh
 
+```
 
 
 
