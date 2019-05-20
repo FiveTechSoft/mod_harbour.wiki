@@ -1,24 +1,24 @@
-**How to test the Apache mod on Windows:**
+**0.** Go to Windows features and enable the Windows SubSystem Linux. Windows will ask you to reboot.
 
-**1.** Download Apache from here and unzip it at c:\Apache24
+**1.** Go to Windows Store and download Ubuntu 18.04 LTS
 
-https://home.apache.org/~steffenal/VC15/binaries/httpd-2.4.39-win64-VC15.zip
+**2.** A prompt will appear on Windows and click on Launch. After some minutes you will be prompted for a username and password of your choice
 
-**2.** Download the mod mod_harbour.so from this repository and copy it to:
+**3.** From Ubuntu do this:
 
-c:\Apache24\modules\mod_harbour.so
+```
+git clone https://github.com/fivetechsoft/mod_harbour
+chmod +x ./mod_harbour/linux/go.sh
+./mod_harbour/linux/go.sh
 
-**3.** Edit c:\Apache24\conf\httpd.conf and add these lines:
+```
 
-LoadModule harbour_module modules/mod_harbour.so
+**4.** On Windows Microsoft Edge or Chrome go to localhost/test.prg
 
-...
+**5.** To start making your own tests, from Ubuntu do:
 
-AddHandler harbour-handler .prg      (place this after </  Directory>)
+sudo nano -c /var/www/html/test.prg
 
-**4.** In c:\Apache24\htdocs\ besides index.html add the provided test.prg
+Ctrl+X to save 
 
-**5.** Start Apache executing c:\Apache24\bin\httpd.exe
-
-**6.** From your web browser go to localhost/test.prg
-
+and refresh your browser
