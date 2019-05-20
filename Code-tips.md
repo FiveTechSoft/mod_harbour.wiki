@@ -39,4 +39,16 @@ function harbour_var( cText )
 
 return cText
 ```
+
+Example:
+```
+private cName := "Antonio!"
+cHTML := ""
+text into cHTML
+<div> It is a test </div>
+[( version() )]
+[( cName )]
+endtext
+? cHTML
+```
 ***
