@@ -2,5 +2,11 @@
 
 2. A prompt will appear on Windows and click on Launch
 
+3. From Ubuntu type this:
+
+git clone https://github.com/fivetechsoft/mod_harbour
+
+
+
 
 
