@@ -14,4 +14,16 @@ mysql> exit;
 
 ***
 
+If the mysql-server installation setops with this error:
+
+Cannot stat file /proc/1/fd/5: Operation not permitted
+
+then, close the bash, reopen it and do this:
+
+sudo service mysql start 
+
+sudo dpkg --configure -a
+
+***
+
 **location for client lib: /usr/lib/x86_64-linux-gnu/libmysqlclient.so**
