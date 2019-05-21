@@ -14,7 +14,7 @@ mysql> exit;
 
 ***
 
-If the mysql-server installation setops with this error:
+If the mysql-server installation stops with this error:
 
 Cannot stat file /proc/1/fd/5: Operation not permitted
 
