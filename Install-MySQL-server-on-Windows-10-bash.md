@@ -24,6 +24,8 @@ sudo service mysql start
 
 sudo dpkg --configure -a
 
+https://stackoverflow.com/questions/54835516/windows-subsystem-install-mysql-server
+
 ***
 
 **location for client lib: /usr/lib/x86_64-linux-gnu/libmysqlclient.so**
