@@ -1,3 +1,13 @@
+Instead of modifying Harbour sources for yourself, please use our Harbour fork with all these changes already included into it:
+
+https://github.com/FiveTechSoft/harbour_for_modHarbour
+
+git clone https://github.com/FiveTechSoft/harbour_for_modHarbour harbour
+
+***
+
+**In case that you want to build it from scratch:**
+
 In both **config/dyn.mk** and **config/lib.mk** HB_DYN_LIBS add hbcplr \
 
 In **src/Makefile** DYNDIRLIST_BASE add src/compiler \
