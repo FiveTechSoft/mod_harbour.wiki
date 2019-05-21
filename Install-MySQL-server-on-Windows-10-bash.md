@@ -29,3 +29,20 @@ https://stackoverflow.com/questions/54835516/windows-subsystem-install-mysql-ser
 ***
 
 **location for client lib: /usr/lib/x86_64-linux-gnu/libmysqlclient.so**
+
+*** 
+
+In case that you want to uninstall it:
+
+```
+sudo apt-get remove --purge mysql*
+sudo apt-get autoremove
+sudo apt-get autoclean
+Completely uninstall MySQL Client Core 5.7:
+sudo apt-get purge mysql-server mysql-client mysql-common mysql-server-core-5.7 mysql-client-core-5.7
+sudo rm -rf /etc/mysql /var/lib/mysql
+sudo apt-get autoremove
+sudo apt-get autoclean
+sudo rm -rf /var/lib/mysql
+sudo rm -rf /etc/mysql
+```
