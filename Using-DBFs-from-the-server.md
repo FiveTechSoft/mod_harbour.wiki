@@ -1,0 +1,12 @@
+**1. Create a new folder in /var/www** 
+
+cd /var/www
+mkdir ./test
+chmod 0777 ./test
+chown www-data:www-data ./test
+
+**2. Place in /var/www/test your DBFs**
+
+3. From your PRG do:
+
+**USE "/var/www/test/mydbf.dbf"**
