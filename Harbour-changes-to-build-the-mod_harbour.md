@@ -14,4 +14,6 @@ To avoid building the contrib libs and reduce building time:
 
 export HB_BUILD_CONTRIBS=no
 
+***
+
 Correct libharbour.so.3.2.0 size should be around 6.262.832
