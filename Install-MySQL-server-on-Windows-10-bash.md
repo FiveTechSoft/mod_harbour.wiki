@@ -10,7 +10,7 @@ mysql> show databases;
 
 mysql> exit;
 
-**apt-get install libmysqlclient-dev**
+**sudo apt-get install libmysqlclient-dev**
 
 ***
 
