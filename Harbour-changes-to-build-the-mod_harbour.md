@@ -20,11 +20,11 @@ Copy **apache.prg** to src/rtl and modify Makefile to add it in PRG_SOURCES sect
 
 If you want to have sources line numbers do this before calling make:
 
-export HB_USER_PRGFLAGS=-l-
+**export HB_USER_PRGFLAGS=-l-**
 
 To avoid building the contrib libs and reduce building time:
 
-export HB_BUILD_CONTRIBS=no
+**export HB_BUILD_CONTRIBS=no**
 
 ***
 
