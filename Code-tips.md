@@ -6,7 +6,34 @@
 
 #define CRLF hb_OsNewLine()
 ```
+***
+```
+#xcommand TEMPLATE => #pragma __cstream | AP_RPuts( Template( %s ) ) 
 
+function Main()
+
+   TEMPLATE
+     Test<br>
+     <?prg Time() ?><br>
+     Otro<br>
+     <?prg DToC( Date() ) ?><br>
+     Si, ok<br>
+   ENDTEXT  
+
+return nil
+
+function Template( cText )
+
+   local nStart, nEnd, cCode
+
+   while ( nStart := At( "<?prg", cText ) ) != 0
+      nEnd = At( "?>", SubStr( cText, nStart + 5 ) )
+      cCode = SubStr( cText, nStart + 5, nEnd - 1 )
+      cText = SubStr( cText, 1, nStart - 1 ) + &( cCode ) + SubStr( cText, nStart + nEnd + 6 )
+   end 
+   
+return cText
+```
 ***
 ```
 #xtranslate text into <v> [<rst:reset>]   => #pragma __text|<v>+=harbour_var(%s);if(<.rst.>,<v>:="",)
