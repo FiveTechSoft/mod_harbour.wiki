@@ -28,4 +28,14 @@ To avoid building the contrib libs and reduce building time:
 
 ***
 
+sudo apt-get install gcc
+
+sudo apt-get install make
+
+cd harbour
+
+make
+
+***
+
 Correct libharbour.so.3.2.0 size should be around 6.262.832
