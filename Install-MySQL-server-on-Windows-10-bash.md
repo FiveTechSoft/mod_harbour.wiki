@@ -4,7 +4,7 @@
 
 sudo service mysql start
 
-mysql -uroot -p
+sudo mysql -uroot -p
 
 mysql> show databases;
 
