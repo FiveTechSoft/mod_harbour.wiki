@@ -5,3 +5,13 @@
 ln -sf /mnt/c/temp/test.prg ./test.prg
 
 **3. Edit test.prg from c:\temp**  
+
+***
+
+1. Go to /var/www/html and create there a symbolic link to a Windows folder:
+
+cd /var/www/html
+
+ln -sf /mnt/c/temp mod_harbour_examples
+
+2. From the Windows browser go to localhost/mod_harbour_examples
