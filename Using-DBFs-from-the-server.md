@@ -13,3 +13,7 @@ chown www-data:www-data ./test
 3. From your PRG do:
 
 **USE "/var/www/test/mydbf.dbf"**
+
+**3. To check that you have properly done it, do this:**
+
+ls -l
