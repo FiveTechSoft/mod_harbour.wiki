@@ -1,5 +1,7 @@
 | Name  | Description |
 | ------------- | ------------- |
-| [AP_RPuts()](function_AP_RPuts()) | Sends a value, converted into a string, to the client. Returns the number of bytes sent or -1 if there is an error |
-| [MsgYesNo()](function_MsgYesNo())  | Ask the user to select an option |
-| [MsgGet()](function_MsgGet())  | Ask the user to write some data |
+| [AP_RPuts( uValue )](function_AP_RPuts()) | Sends a value, converted into a string, to the client. Returns the number of bytes sent or -1 if there is an error |
+| [AP_FileName()](function_AP_FileName()) | returns the filename.prg provided to Apache by the client |
+| [AP_Args()](function_AP_Args())  | returns the args provided to Apache by the client if any |
+| [AP_Method()](function_AP_Method())  | returns "GET" or "POST" according to the client request |
+| [AP_UserIP()](function_AP_UserIP())  | returns the IP, as string, of the client |
