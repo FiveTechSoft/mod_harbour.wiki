@@ -7,3 +7,9 @@
 | [AP_Args()](function_AP_Args())  | returns the args provided to Apache by the client if any |
 | [AP_Method()](function_AP_Method())  | returns "GET" or "POST" according to the client request |
 | [AP_UserIP()](function_AP_UserIP())  | returns the IP, as string, of the client |
+
+## mod API
+
+| Name  | Description |
+| ------------- | ------------- |
+| [Execute( cCode, ... )](function_Execute()) | Compiles and executes PRG code |
