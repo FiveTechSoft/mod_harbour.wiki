@@ -13,3 +13,4 @@
 | Name  | Description |
 | ------------- | ------------- |
 | [Execute( cCode, ... )](function_Execute()) | Compiles and executes PRG code, using optional ... parameters (compilation flags) |
+| [ValToChar( uValue )](function_ValToChar()) | Turns any value into a string |
