@@ -12,4 +12,4 @@
 
 | Name  | Description |
 | ------------- | ------------- |
-| [Execute( cCode, ... )](function_Execute()) | Compiles and executes PRG code |
+| [Execute( cCode, ... )](function_Execute()) | Compiles and executes PRG code, using optional ... parameters (compilation flags) |
