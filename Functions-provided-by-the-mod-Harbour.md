@@ -1,3 +1,5 @@
+## Apache API
+
 | Name  | Description |
 | ------------- | ------------- |
 | [AP_RPuts( uValue )](function_AP_RPuts()) | Sends a value, converted into a string, to the client. Returns the number of bytes sent or -1 if there is an error |
