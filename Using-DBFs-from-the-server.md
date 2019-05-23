@@ -12,7 +12,7 @@ chown www-data:www-data ./test
 
 3. From your PRG do:
 
-**USE "/var/www/test/mydbf.dbf"**
+**USE "/var/www/test/mydbf.dbf"** SHARED 
 
 **3. To check that you have properly done it, do this:**
 
