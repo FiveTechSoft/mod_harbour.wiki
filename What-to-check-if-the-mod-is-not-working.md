@@ -5,3 +5,7 @@
    SetHandler harbour
 </FilesMatch>
 ```
+
+2. Restart apache doing this:
+
+sudo apachectl restart
