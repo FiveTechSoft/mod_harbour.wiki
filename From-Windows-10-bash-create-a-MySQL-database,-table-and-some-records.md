@@ -14,5 +14,7 @@ INSERT INTO users VALUES ('Peter Pan', 45);
 
 SELECT * FROM users;
 
+GRANT ALL PRIVILEGES ON dbHarbour TO 'username'@'localhost' IDENTIFIED BY 'password';
+
 exit;
 
