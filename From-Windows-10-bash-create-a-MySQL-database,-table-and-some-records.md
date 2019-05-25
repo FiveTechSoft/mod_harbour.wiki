@@ -18,3 +18,10 @@ GRANT ALL PRIVILEGES ON dbHarbour TO 'username'@'localhost' IDENTIFIED BY 'passw
 
 exit;
 
+***
+
+Check existing MySQL users:
+
+SELECT User FROM mysql.user; 
+
+
