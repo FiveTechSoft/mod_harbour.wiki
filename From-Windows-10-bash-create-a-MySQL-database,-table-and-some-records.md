@@ -16,6 +16,8 @@ SELECT * FROM users;
 
 GRANT ALL PRIVILEGES ON dbHarbour TO 'username'@'localhost' IDENTIFIED BY 'password';
 
+GRANT SELECT ON *.* TO 'username'@'localhost';
+
 exit;
 
 ***
