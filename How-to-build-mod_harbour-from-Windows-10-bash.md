@@ -12,7 +12,7 @@
 
 7. git clone https://github.com/fivetechsoft/mod_harbour
 
-8. cp ~/mod_harbour/linux/mod_harbour.c ~/temp
+8. cp ~/mod_harbour/linux/mod_harbour.c ~/temp/harbour
 
 9. cd ~/temp
 
