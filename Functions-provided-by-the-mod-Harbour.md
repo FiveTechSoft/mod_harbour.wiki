@@ -3,11 +3,13 @@
 | Name  | Description | Example |
 | ------------- | ------------- | ------------- |
 | [AP_RPuts( uValue )](function_AP_RPuts()) | Sends a value, converted into a string, to the client. Returns the number of bytes sent or -1 if there is an error | ... |
-| [AP_FileName()](function_AP_FileName()) | returns the filename.prg provided to Apache by the client | ... |
-| [AP_Args()](function_AP_Args())  | returns the args provided to Apache by the client if any | ... |
+| [AP_FileName() --> cFileName ](function_AP_FileName()) | returns the filename.prg provided to Apache by the client | ... |
+| [AP_Args() --> cArgs ](function_AP_Args())  | returns the args provided to Apache by the client if any | ... |
 | [AP_Method()](function_AP_Method())  | returns "GET" or "POST" according to the client request | ... |
-| [AP_UserIP()](function_AP_UserIP())  | returns the IP, as string, of the client | ... |
-| [AP_HeadersIn()](function_AP_HeadersIn())  | returns a hash with each headers pair, key and value | ... |
+| [AP_UserIP() --> cUserIP ](function_AP_UserIP())  | returns the IP, as string, of the client | ... |
+| [AP_HeadersIn() --> Hash ](function_AP_HeadersIn())  | returns a hash with all headers pairs, key and value | ... |
+| [AP_PostPairs() --> Hash ](function_AP_PostPairs())  | returns a hash with all POST pairs, key and value | ... |
+| [AP_SetContentType( cType )](function_AP_SetContentType())  | sets the type of the response page | ... |
 
 ## mod API
 
