@@ -18,3 +18,5 @@
 | [Execute( cCode, ... )](function_Execute()) | Compiles and executes PRG code, using optional ... parameters (compilation flags) | ... |
 | [ValToChar( uValue )](function_ValToChar()) | Turns any value into a string | ... |
 | [GetErrorInfo( oError )](function_GetErrorInfo()) | returns all the oError info as a multiples lines string | ... |
+| [InlinePRG( cText )](function_InlinePRG()) | search for <prg? ... ?> blocks and execute them, replacing them with the 
+ returned value | ... |
