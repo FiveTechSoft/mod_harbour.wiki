@@ -1,4 +1,4 @@
-mysql -u root -p
+sudo mysql -u root -p
 
 CREATE DATABASE dbHarbour;
 
