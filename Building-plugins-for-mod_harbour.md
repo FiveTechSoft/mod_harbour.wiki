@@ -1,3 +1,5 @@
+0. cd ~
+
 1. git clone https://github.com/fivetechsoft/harbour_for_modharbour
 
 2. cd harbour_for_modharbour
@@ -8,4 +10,18 @@
 
 5. make
 
-5. cd harbour_for_modharbour/bin/linux/gcc
+6. cd ~/harbour_for_modharbour/bin/linux/gcc
+
+7. nano test.prg
+
+```
+function Test()
+
+return 123
+```
+
+8. ./hbmk2 -hbdyn test.prg -omyplugin
+
+9. sudo cp ./libmyplugin.so /var/www/html
+
+10. edit samples/plugin.prg and replace your plugin name there
