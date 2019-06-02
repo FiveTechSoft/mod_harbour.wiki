@@ -20,7 +20,7 @@ function Test()
 return 123
 ```
 
-8. ./hbmk2 -hbdyn test.prg -omyplugin
+8. **./hbmk2 -hbdyn test.prg -lhbmaindllp -omyplugin**
 
 9. sudo cp ./libmyplugin.so /var/www/html
 
