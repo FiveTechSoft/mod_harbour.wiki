@@ -10,10 +10,10 @@ chown www-data:www-data test
 
 chown www-data:www-data *
 
-3. From your PRG do:
+**3. From your PRG do:**
 
-**USE "/var/www/test/mydbf.dbf"** **SHARED** // don't forget this to allow simultaneous users!!!
+USE "/var/www/test/mydbf.dbf" **SHARED** // don't forget this to allow simultaneous users!!!
 
-**3. To check that you have properly done it, do this:**
+**4. To check that you have properly done it, do this:**
 
 ls -l
