@@ -19,7 +19,7 @@
 | [ValToChar( uValue )](function_ValToChar()) | Turns any value into a string | ... |
 | [GetErrorInfo( oError )](function_GetErrorInfo()) | returns all the oError info as a multiples lines string | ... |
 | [InlinePRG( cText )](function_InlinePRG()) | search for <prg? ... ?> blocks and execute them, replacing them with the returned value |
-| [ReplaceBlocks( cCode, [cStartBlock], [cEndBlock] )](function_ReplaceBlocks()) | locates some blocks and macro evaluate them | ... |
+| [ReplaceBlocks( @cCode, [cStartBlock], [cEndBlock] )](function_ReplaceBlocks()) | locates some blocks and macro evaluate them and returns .T. if blocks found and replaced | ... |
 | [PathBase( [cPathFileName] )](function_PathBase()) |  returns the computer folder where the app is located, or where a file is located | ... |
 | [PathUrl()](function_PathUrl()) |  returns the url of the app | ... |
 | [Include( [cPathFileName] )](function_Include()) | includes a file from the computer relative to where the app is located | ... |
