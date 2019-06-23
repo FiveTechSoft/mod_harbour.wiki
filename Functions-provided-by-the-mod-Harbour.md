@@ -19,4 +19,5 @@
 | [ValToChar( uValue )](function_ValToChar()) | Turns any value into a string | ... |
 | [GetErrorInfo( oError )](function_GetErrorInfo()) | returns all the oError info as a multiples lines string | ... |
 | [InlinePRG( cText )](function_InlinePRG()) | search for <prg? ... ?> blocks and execute them, replacing them with the 
- returned value | ... |
+ returned value |
+| [PathBase( [cPathFile] )](function_PathBase()) |  returns the computer folder where the app is located, or where a folder is located | ... |
