@@ -2,13 +2,13 @@
 
 cd /var/www
 
-mkdir ./test
+mkdir test
 
-chmod 0777 ./test
-
-chown www-data:www-data ./test
+chown www-data:www-data test
 
 **2. Place in /var/www/test your DBFs**
+
+chown www-data:www-data *
 
 3. From your PRG do:
 
