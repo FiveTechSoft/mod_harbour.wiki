@@ -8,7 +8,7 @@ ln -sf /mnt/c/temp/test.prg ./test.prg
 
 ***
 
-**0. sudo nano /etc/ssh/sshd_config
+**0. sudo nano /etc/ssh/sshd_config**
 
 change PasswordAuthentication no to PasswordAuthentication yes
 
