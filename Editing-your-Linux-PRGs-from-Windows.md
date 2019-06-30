@@ -8,6 +8,12 @@ ln -sf /mnt/c/temp/test.prg ./test.prg
 
 ***
 
+**0. sudo nano /etc/ssh/sshd_config
+
+change PasswordAuthentication no to PasswordAuthentication yes
+
+sudo service ssh restart
+
 **1. From bash start sshd**
 
 sudo service ssh --full-restart
