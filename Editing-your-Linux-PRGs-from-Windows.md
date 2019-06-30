@@ -12,6 +12,8 @@ ln -sf /mnt/c/temp/test.prg ./test.prg
 
 change PasswordAuthentication no to PasswordAuthentication yes
 
+sudo /usr/bin/ssh-keygen -A
+
 sudo service ssh restart
 
 **1. From bash start sshd**
