@@ -8,6 +8,12 @@ ln -sf /mnt/c/temp/test.prg ./test.prg
 
 ***
 
+**1. From bash start sshd**
+
+sudo service ssh --full-restart
+
+***
+
 1. Go to /var/www/html and create there a symbolic link to a Windows folder:
 
 cd /var/www/html
