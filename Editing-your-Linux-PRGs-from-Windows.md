@@ -2,7 +2,7 @@
 
 **2. Install "Remote development" extension**
 
-**3. Start sshd from the bash
+**3. Start sshd from the bash**
 
 ***
 
