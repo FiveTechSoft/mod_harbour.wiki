@@ -1,3 +1,11 @@
+**1. Install vscode**
+
+**2. Install "Remote development" extension**
+
+**3. Start sshd from the bash
+
+***
+
 **1. Place your PRGs at /var/www/html**
 
 **2. Create a symbolic link to a Windows folder:**
