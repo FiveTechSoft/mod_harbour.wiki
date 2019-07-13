@@ -8,4 +8,4 @@ https://www.w3schools.com/bootstrap/bootstrap_ref_comp_glyphs.asp
 
 Font Awesome 5 Editor Icons
 
-https://www.w3schools.com/icons/fontawesome5_icons_editors.asp 
+https://www.w3schools.com/icons/fontawesome5_intro.asp 
