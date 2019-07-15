@@ -1,6 +1,9 @@
 From Linux or OSX:
+
    sudo mysql -u root -p
+
 from Windows:
+
    c:\Program Files\MySQL\MySQL Server 8.0\bin>mysql -u harbour -p
 
 CREATE DATABASE dbHarbour;
