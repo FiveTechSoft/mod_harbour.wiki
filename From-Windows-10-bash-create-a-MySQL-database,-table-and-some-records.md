@@ -33,12 +33,9 @@ Create a user named 'harbour':
 mysql> CREATE USER 'harbour'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password';
 ```
 ```
-mysql> GRANT ALL PRIVILEGES ON database_name.* TO'foo'@'localhost';
+mysql> GRANT ALL PRIVILEGES ON dbharbour.* TO'harbour'@'localhost';
 ```
 
-```
-GRANT SELECT ON *.* TO 'harbour'@'localhost';
-```
 ***
 
 Check existing MySQL users:
