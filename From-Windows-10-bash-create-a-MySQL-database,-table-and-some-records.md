@@ -22,10 +22,6 @@ INSERT INTO users VALUES ('Peter Pan', 45);
 
 SELECT * FROM users;
 
-
-
-GRANT ALL PRIVILEGES ON dbHarbour TO 'harbour'@'localhost' IDENTIFIED BY 'password';
-
 ***
 
 Create a user named 'harbour':
