@@ -22,13 +22,23 @@ INSERT INTO users VALUES ('Peter Pan', 45);
 
 SELECT * FROM users;
 
+
+
 GRANT ALL PRIVILEGES ON dbHarbour TO 'harbour'@'localhost' IDENTIFIED BY 'password';
+
+***
+
+Create a user named 'harbour':
+```
+mysql> CREATE USER 'harbour'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password';
+```
+```
+mysql> GRANT ALL PRIVILEGES ON database_name.* TO'foo'@'localhost';
+```
 
 ```
 GRANT SELECT ON *.* TO 'harbour'@'localhost';
 ```
-exit;
-
 ***
 
 Check existing MySQL users:
