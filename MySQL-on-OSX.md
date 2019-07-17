@@ -4,6 +4,8 @@ Install "Brew" OSX packages manager:
 
 brew install mysql
 
+mysql -u root
+
 ```
 mysql.server start
 
