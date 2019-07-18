@@ -9,3 +9,7 @@ https://www.w3schools.com/bootstrap/bootstrap_ref_comp_glyphs.asp
 Font Awesome 5 Editor Icons
 
 https://www.w3schools.com/icons/fontawesome5_intro.asp 
+
+Bootstrap forms designer
+
+https://bootsnipp.com/forms
