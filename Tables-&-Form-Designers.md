@@ -12,6 +12,8 @@ https://www.w3schools.com/icons/fontawesome5_intro.asp
 
 Bootstrap forms designer
 
+https://draggable.github.io/formeo/
+
 https://formbuilder.online/
 
 https://bootstrapstudio.io/
