@@ -6,5 +6,5 @@
     * [mod_harbour for Linux](mod_harbour-setup-for-Linux)
     * [mod_harbour for Apple OSX](mod_harbour-setup-for-OSX)
   * [Reference guide]()
-    * [Functions](modharbour_functions)
+    * [Functions](Functions-provided-by-the-mod-Harbour)
     * [Classes](modharbour_classes)
