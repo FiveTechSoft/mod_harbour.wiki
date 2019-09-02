@@ -1,4 +1,4 @@
- * [Setup]
+ * Setup
 
     For ALL operating systems first do: git clone https://github.com/fivetechsoft/mod_harbour
 
