@@ -1,11 +1,11 @@
 **Xampp users:**
 
-** Depending Xampp version (32/64 bits) you need copy 2 files from folder mod_harbour\windows\win32 
-** or mod_harbour\windows\win64
+Depending Xampp version **(32/64 bits)** you need copy 2 files from folder **mod_harbour\windows\win32** 
+or **mod_harbour\windows\win64**
 
-copy mod_harbour.so into c:\xampp\apache\modules\
+copy **mod_harbour.so** into **c:\xampp\apache\modules\**
 
-copy libharbour.dll into c:\xampp\htdocs\
+copy **libharbour.dll** into **c:\xampp\htdocs\**
 
 ** You need config the first time c:\xampp\apache\conf\httpd.conf   **
 
