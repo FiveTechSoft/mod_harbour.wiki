@@ -1,3 +1,7 @@
+The new and mush easier way to do it is:
+
+**samples/plugin.prg**
+
 0. cd ~
 
 1. git clone https://github.com/fivetechsoft/harbour_for_modharbour
