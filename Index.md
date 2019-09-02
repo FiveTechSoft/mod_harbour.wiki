@@ -1,5 +1,5 @@
  * [Setup](Setup)
-    * [mod_harbour for Windows](build_Harbour_for_Android)
+    * [mod_harbour for Windows](mod_harbour-setup-for-Windows-Xampp)
     * [mod_harbour for Linux](build_Harbour_for_Android)
     * [mod_harbour for Apple OSX](build_Harbour_for_Android)
   * [Building FiveTouch]()
