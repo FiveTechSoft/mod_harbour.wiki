@@ -34,6 +34,8 @@ mysql> CREATE USER 'harbour'@'localhost' IDENTIFIED WITH mysql_native_password;
 ```
 ```
 mysql> GRANT ALL PRIVILEGES ON dbharbour.* TO'harbour'@'localhost';
+update mysql.user SET Password=PASSWORD('password') WHERE User='harbour';
+flush privileges;
 ```
 
 ***
