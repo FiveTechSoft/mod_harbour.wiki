@@ -10,3 +10,7 @@
   * [Reference guide]()
     * [Functions](Functions-provided-by-the-mod-Harbour)
     * [Classes](modharbour_classes)
+
+  * Install MariaDb in case you want to use it
+    * [Linux](Install MariaDB on Linux)
+    
