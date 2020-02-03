@@ -12,5 +12,5 @@
     * [Classes](modharbour_classes)
 
   * Install MariaDb in case you want to use it
-    * [Linux](Install MariaDB on Linux)
+    * [Linux](Install_MariaDB_on_Linux)
     
