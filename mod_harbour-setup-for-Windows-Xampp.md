@@ -1,13 +1,12 @@
 **Xampp users:**
 
-Depending Xampp version **(32/64 bits)** you need copy 2 files from folder **mod_harbour\windows\win32** 
-or **mod_harbour\windows\win64**
+Depending on the used Xampp version **(32/64 bits)** you need to copy two files from the folder **mod_harbour\windows\win32** or **mod_harbour\windows\win64**
 
-copy **mod_harbour.so** into c:\xampp\apache\modules\
+copy **mod_harbour.so** to c:\xampp\apache\modules\
 
-copy **libharbour.dll** into c:\xampp\htdocs\
+copy **libharbour.dll** to c:\xampp\htdocs\
 
-You need config the first time c:\xampp\apache\conf\httpd.conf
+Then you have to edit c:\xampp\apache\conf\httpd.conf
 
 ```
 LoadModule harbour_module modules/mod_harbour.so
@@ -17,7 +16,7 @@ LoadModule harbour_module modules/mod_harbour.so
 </FilesMatch>
 ```
 
-That's all ... You can start Xampp Control Panel 
+(re)start Apache from the Xampp Control Panel 
 
 For easy of testing, copy all mod_harbour\samples to c:\xampp\htdocs\samples
 
