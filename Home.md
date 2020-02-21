@@ -10,7 +10,7 @@
     * [mod_harbour for Linux](mod_harbour-setup-for-Linux)
     * [mod_harbour for Apple OSX](https://github.com/FiveTechSoft/mod_harbour/blob/master/osx/readme.md)
 
-  * [Reference guide]
+  * Reference guide
     * [Functions](Functions-provided-by-the-mod-Harbour)
     * [Classes](modharbour_classes)
 
