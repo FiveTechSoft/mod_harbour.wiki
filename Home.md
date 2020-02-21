@@ -11,8 +11,8 @@
     * [Functions](Functions-provided-by-the-mod-Harbour)
     * [Classes](modharbour_classes)
 
-  * How to build Harbour in order to build mod_harbour yourself
-    * [Harbour](How_to_build_Harbour)
+  * How to build Harbour to build mod_harbour yourself
+    * [Harbour](How_to_build_Harbour_to_build_mod_harbour_yourself)
 
   * Install MariaDb in case you want to use it
     * [Linux](Install_MariaDB_on_Linux)
