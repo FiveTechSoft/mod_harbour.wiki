@@ -19,4 +19,11 @@ del .\src\common\obj\win\msvc\hbverdsp.obj
 win-make.exe
 ```
 
-3. For Linux and Apple:
+3. For Linux 
+```
+sudo apt-get update
+sudo apt-get install openssl
+sudo apt-get install curl
+```
+
+4. For Apple OSX:
