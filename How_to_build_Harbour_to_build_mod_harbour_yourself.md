@@ -2,6 +2,7 @@
 
 ```
 git clone https://github.com/harbour/core harbour
+cd harbour
 ```
 
 2. For Windows: gomsvc64.bat
