@@ -25,5 +25,11 @@ sudo apt-get update
 sudo apt-get install openssl
 sudo apt-get install curl
 ```
+```
+export HB_WITH_CURL=/usr/include/x86_64-linux-gnu/curl
+export HB_BUILD_CONTRIB=""
+
+make
+```
 
 4. For Apple OSX:
