@@ -5,6 +5,8 @@ git clone https://github.com/harbour/core harbour
 ```
 
 2. For Windows:
+
+gomsvc64.bat
 ```
 call "%ProgramFiles(x86)%\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build\vcvarsall.bat" x86_amd64
 set HB_BUILD_MODE=c
