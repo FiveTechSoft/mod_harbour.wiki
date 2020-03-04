@@ -23,3 +23,5 @@
 | [PathBase( [cPathFileName] )](function_PathBase()) |  returns the computer folder where the app is located, or where a file is located | ... |
 | [PathUrl()](function_PathUrl()) |  returns the url of the app | ... |
 | [Include( [cPathFileName] )](function_Include()) | includes a file from the computer relative to where the app is located | ... |
+| [SetCookie( cName, cValue, nSecs, cPath, cDomain, lHttps, lOnlyHttp ) )] | creates a cookie | ... |
+| [GetCookies() )] | retrieves all cookies as a hash | ... |
