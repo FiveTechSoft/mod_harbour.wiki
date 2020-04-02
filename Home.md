@@ -20,6 +20,6 @@
   * Install MariaDb in case you want to use it
     * [Linux](Install_MariaDB_on_Linux)
 
-  * Please donate
-    * [Get good karma](Please-donate) 
+  * FiveTech Software
+    * [Please donate](Please-donate) 
     
