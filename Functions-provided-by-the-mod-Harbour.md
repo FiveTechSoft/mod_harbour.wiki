@@ -2,12 +2,13 @@
 
 | Name  | Description | Example |
 | ------------- | ------------- | ------------- |
-| [AP_RPuts( uValue )](function_AP_RPuts()) | Sends a value, converted into a string, to the client. Returns the number of bytes sent or -1 if there is an error | ... |
+| [AP_RPuts( uValue )](function_AP_RPuts()) | Sends a value, converted into a string, to the client. Returns nil | ... |
 | [AP_FileName() --> cFileName ](function_AP_FileName()) | returns the filename.prg provided to Apache by the client | ... |
 | [AP_Args() --> cArgs ](function_AP_Args())  | returns the args provided to Apache by the client if any | ... |
 | [AP_Method()](function_AP_Method())  | returns "GET" or "POST" according to the client request | ... |
 | [AP_UserIP() --> cUserIP ](function_AP_UserIP())  | returns the IP, as string, of the client | ... |
 | [AP_HeadersIn() --> Hash ](function_AP_HeadersIn())  | returns a hash with all headers pairs, key and value | ... |
+| [AP_GetPairs() --> Hash ](function_AP_GetPairs())  | returns a hash with all GET pairs, key and value | ... |
 | [AP_PostPairs() --> Hash ](function_AP_PostPairs())  | returns a hash with all POST pairs, key and value | ... |
 | [AP_SetContentType( cType )](function_AP_SetContentType())  | sets the type of the response page | ... |
 
