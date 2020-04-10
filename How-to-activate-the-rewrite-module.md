@@ -12,6 +12,8 @@ AllowOverride All
 
 4. Restart Apache
 
+sudo apachectl restart (from OSX and Linux)
+
 Finally in the folder where your app is, create a .htaccess file with this content:
 ```
 Options -Indexes
