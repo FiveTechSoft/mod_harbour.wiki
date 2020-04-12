@@ -18,9 +18,9 @@ chmod +x ./mod_harbour/linux/go.sh
 **4.** On Windows Microsoft Edge or Chrome go to localhost/test.prg
 
 **5.** To start making your own tests, from Ubuntu do:
-
+```
 sudo nano -c /var/www/html/test.prg
-
+```
 Ctrl+X to save 
 
 or much much better: use vscode from Windows to edit your bash (Linux) files. Run this from Ubuntu:
