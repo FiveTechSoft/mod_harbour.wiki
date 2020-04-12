@@ -23,6 +23,9 @@ sudo nano -c /var/www/html/test.prg
 
 Ctrl+X to save 
 
-or much much better: use vscode from Windows to edit your bash (Linux) files
+or much much better: use vscode from Windows to edit your bash (Linux) files. Run this from Ubuntu:
+```
+code .
+```
 
 and refresh your browser
