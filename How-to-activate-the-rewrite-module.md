@@ -20,3 +20,8 @@ Options -Indexes
 RewriteEngine On
 RewriteRule ^([a-zA-Z]+)$ index.prg/?$1 [NC,QSA]
 ```
+
+Linux users:
+```
+sudo a2enmod rewrite
+```
