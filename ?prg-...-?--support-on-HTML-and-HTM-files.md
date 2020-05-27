@@ -2,7 +2,9 @@ In order to have <?prg ... ?> support on HTML and HTM files do this:
 
 1. Create a .htaccess with this content where your HTML/HTM pages are:
 
+```
 AddHandler harbour .html .htm
+```
 
 2. Modify apache.prg this way:
 ```
