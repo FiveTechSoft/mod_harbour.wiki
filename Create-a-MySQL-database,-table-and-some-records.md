@@ -1,3 +1,8 @@
+1. Install MariaDB:
+```
+sudo apt install mariadb-server
+```
+
 From Linux or OSX:
 ```   
 sudo mysql -u root -p 
