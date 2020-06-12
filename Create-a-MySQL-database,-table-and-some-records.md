@@ -3,6 +3,8 @@
 sudo apt install mariadb-server
 ```
 
+2. run: mysqld
+
 From Linux or OSX:
 ```   
 sudo mysql -u root -p 
