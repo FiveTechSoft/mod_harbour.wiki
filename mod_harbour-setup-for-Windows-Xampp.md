@@ -6,6 +6,8 @@ copy **mod_harbour.so** to c:\xampp\apache\modules\
 
 copy **libharbour.dll** to c:\xampp\htdocs\
 
+Copy these DLLs (bin folder inside the modharbour zip) to c:\Apache24\bin: libcurl-x64.dll, libcrypto-1_1-x64.dll and libssl-1_1-x64.dll If you are using Xampp, then copy the DLLs to C:\xampp\apache\bin
+
 Then you have to edit c:\xampp\apache\conf\httpd.conf
 
 ```
