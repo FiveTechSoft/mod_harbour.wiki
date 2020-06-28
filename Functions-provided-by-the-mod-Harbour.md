@@ -1,3 +1,19 @@
+## mod_harbour fastCGI
+
+| Name  | Description | Example |
+| ------------- | ------------- | ------------- |
+| [MH_Echo( uValue )](function_MH_Echo()) | Sends a value, converted into a string, to the client. Returns nil | ... |
+| [MH_FileName() --> cFileName ](function_MH_FileName()) | returns the filename.prg provided to Apache by the client | ... |
+| [MH_Query() --> cArgs ](function_MH_Query())  | returns the args provided to Apache by the client if any | ... |
+| [MH_Method()](function_MH_Method())  | returns "GET" or "POST" according to the client request | ... |
+| [MH_UserIP() --> cUserIP ](function_MH_UserIP())  | returns the IP, as string, of the client | ... |
+| [MH_HeadersIn() --> Hash ](function_MH_HeadersIn())  | returns a hash with all headers pairs, key and value | ... |
+| [MH_GetPairs() --> Hash ](function_MH_GetPairs())  | returns a hash with all GET pairs, key and value | ... |
+| [MH_PostPairs() --> Hash ](function_MH_PostPairs())  | returns a hash with all POST pairs, key and value | ... |
+| [MH_SetContentType( cType )](function_MH_SetContentType())  | sets the type of the response page | ... |
+| [MH_MWrite( cKey, cValue )](function_MH_MWrite())  | sets a shared key value for all instances | ... |
+| [MH_MRead( cType )](function_MH_MRead())  | reads a shared key value for all instances | ... |
+
 ## Apache API
 
 | Name  | Description | Example |
