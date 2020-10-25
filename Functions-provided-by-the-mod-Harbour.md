@@ -2,6 +2,7 @@
 
 | Name  | Description | Example |
 | ------------- | ------------- | ------------- |
+| [MH_Body()](function_MH_Body()) | Returns the request body as a string | ... |
 | [MH_Echo( uValue )](function_MH_Echo()) | Sends a value, converted into a string, to the client. Returns nil | ... |
 | [MH_FileName() --> cFileName ](function_MH_FileName()) | returns the filename.prg provided to Apache by the client | ... |
 | [MH_Query() --> cArgs ](function_MH_Query())  | returns the args provided to Apache by the client if any | ... |
@@ -18,6 +19,7 @@
 
 | Name  | Description | Example |
 | ------------- | ------------- | ------------- |
+| [AP_Body()](function_AP_Body()) | Returns the request body as a string | ... |
 | [AP_RPuts( uValue )](function_AP_RPuts()) | Sends a value, converted into a string, to the client. Returns nil | ... |
 | [AP_FileName() --> cFileName ](function_AP_FileName()) | returns the filename.prg provided to Apache by the client | ... |
 | [AP_Args() --> cArgs ](function_AP_Args())  | returns the args provided to Apache by the client if any | ... |
