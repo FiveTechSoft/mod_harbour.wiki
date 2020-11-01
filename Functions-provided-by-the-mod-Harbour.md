@@ -39,6 +39,8 @@
 | [GetErrorInfo( oError )](function_GetErrorInfo()) | returns all the oError info as a multiples lines string | ... |
 | [InlinePRG( cText )](function_InlinePRG()) | search for <prg? ... ?> blocks and execute them, replacing them with the returned value |
 | [LoadHrb( cHrbFileName )](function_LoadHrb()) | load a HRB file. It can be used as a "meta" command too // {% ... %} |
+| [MRead( cName )](function_MRead()) | it loads a shared memory block | ? MRead( "pwd" )
+| [MWrite( cName, cText )](function_MWrite()) | it creates a new shared memory block with some content | MWrite( "pwd", "my password" ) |
 | [ReplaceBlocks( @cCode, [cStartBlock], [cEndBlock] )](function_ReplaceBlocks()) | locates some blocks and macro evaluate them and returns .T. if blocks found and replaced | ... |
 | [PathBase( [cPathFileName] )](function_PathBase()) |  returns the computer folder where the app is located, or where a file is located | ... |
 | [PathUrl()](function_PathUrl()) |  returns the url of the app | ... |
