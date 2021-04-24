@@ -47,3 +47,4 @@
 | [Include( [cPathFileName] )](function_Include()) | includes a file from the computer relative to where the app is located | ... |
 | SetCookie( cName, cValue, [nSecs], [cPath], [cDomain], [lHttps], [lOnlyHttp] ) | creates a cookie | ... |
 | GetCookies() | retrieves all cookies as a hash | ... |
+| ModBuildDate() | retrieves mod_harbour build date | ... | 
